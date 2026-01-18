@@ -1,0 +1,7 @@
+
+{
+  "name": "EduManager Pro Desktop",
+  "short_name": "EduManager",
+  "start_url": ".",
+  "display": "standalone"
+}

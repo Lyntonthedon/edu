@@ -1,0 +1,25 @@
+
+{
+  "name": "edumanager-pro",
+  "version": "1.0.0",
+  "description": "Offline School Management System",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build-exe": "electron-builder build --win --portable"
+  },
+  "author": "EduManager Systems",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.edumanager.pro",
+    "productName": "EduManager Pro",
+    "win": {
+      "target": "portable",
+      "icon": "https://cdn-icons-png.flaticon.com/512/2991/2991148.png"
+    }
+  }
+}
